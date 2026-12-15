@@ -1,7 +1,7 @@
 {
-  "B" : { "Name" : "Brave" },
-  "E" : { "Name" : "Edge" },
-  "F" : { "Name" : "Firefox" },
-  "Q" : { "Name" : "Qutebrowser" },
-  "V" : { "Name" : "Vivaldi" }
+  "B" : { "Name" : "Brave", "Program" : "C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe" },
+  "E" : { "Name" : "Edge", "Program" : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" },
+  "F" : { "Name" : "Firefox", "Program" : "C:\Program Files\Mozilla Firefox\firefox.exe" },
+  "Q" : { "Name" : "Qutebrowser", "Program" : "C:\Program Files\qutebrowser\qutebrowser.exe" },
+  "V" : { "Name" : "Vivaldi", "Program" : "%A_appdata%\..\Local\Vivaldi\Application\vivaldi.exe" }
 }

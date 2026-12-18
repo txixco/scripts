@@ -146,7 +146,7 @@ $Space:: Send(GetKeyState("ScrollLock","T") = "D" ? "_" : "{Space}")
 
 #C:: {
     Comment := GetComment()
-    Send Comment
+    Send Comment "{Escape}"
     return
 }
 
@@ -208,7 +208,7 @@ $Space:: Send(GetKeyState("ScrollLock","T") = "D" ? "_" : "{Space}")
     return
 }
 
-#O:: Run A_LocalAppData "\Vivaldi\Application\vivaldi.exe --new-window https://configure.zsa.io/voyager/layouts/ArAVZ/NoOyj4/0"
+#O:: Run A_LocalAppData "\Vivaldi\Application\vivaldi.exe --new-window https://configure.zsa.io/ergodox-ez/layouts/P5DJE/latest"
 #T:: {
     Run LINKS_PATH "\Utils\Debian.lnk"
     CenterWindow("Debian", , 50, 0.70)

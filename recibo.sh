@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-DIR_FACTURAS="$HOME/Documentos/facturas"
+DIR_FACTURAS="$HOME/Documents/facturas"
 
 if [[ $# -lt 3 ]]; then
     printf "Uso: %s SERVICIO CASA ARCHIVO\n" "$0"
